@@ -1,0 +1,22 @@
+node_modules
+dist
+.env
+*.log
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+*.pem
+*.key
+
+# Local and generated files
+node_modules/
+dist/
+web_lp_builder/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
